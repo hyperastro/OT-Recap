@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E5_Shadow's 2026 in Off-Topic</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&family=Figtree:wght@500;700&display=swap">
+<style>
+:root{
+  --plum:#2b1040; --blue:#2f4bff; --sun:#ffd23f; --pink:#ff5fa8;
+  --mint:#9be8c8; --coal:#1d0b2e; --paper:#fff8ec;
+  --display:"Bricolage Grotesque","Arial Black","Helvetica Neue",Arial,sans-serif;
+  --body:"Figtree","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-snap-type:y proximity}
+body{margin:0;font-family:var(--body);font-size:18px;line-height:1.45;color:var(--paper);background:var(--plum)}
+a{color:inherit}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+section{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;
+  padding:clamp(28px,7vw,96px);scroll-snap-align:start}
+.inner{width:100%;max-width:760px;margin:0 auto}
+h1,h2{font-family:var(--display);font-weight:800;line-height:.95;margin:0 0 .35em;letter-spacing:-.02em}
+h1{font-size:clamp(44px,11vw,104px)}
+h2{font-size:clamp(30px,6vw,52px)}
+p{margin:0 0 .8em;max-width:34em}
+.big{font-family:var(--display);font-weight:800;font-size:clamp(88px,26vw,230px);line-height:.85;
+  letter-spacing:-.045em;margin:.05em 0 .12em;font-variant-numeric:tabular-nums}
+.big.long{font-size:clamp(48px,13vw,130px)}
+.sub{font-size:clamp(18px,3vw,24px);font-weight:600}
+.note{opacity:.8;font-size:.9em}
+
+.hero{background:var(--plum)}
+.hero .avatar{width:clamp(96px,22vw,168px);aspect-ratio:1;border-radius:50%;object-fit:cover;
+  border:5px solid var(--sun);margin-bottom:28px;background:#fff}
+.hero h1 span{display:block}
+.posts{background:var(--blue)}
+.threads{background:var(--sun);color:var(--coal)}
+.replies{background:var(--pink);color:var(--coal)}
+.top{background:var(--mint);color:var(--coal)}
+.bottom{background:var(--coal)}
+.locked{background:#ff7a2f;color:var(--coal)}
+.chars{background:#087a7a}
+.pics{background:#d62839}
+.words{background:#c9b6ff;color:var(--coal)}
+
+.meter{position:relative;height:18px;border-radius:9px;background:rgba(255,255,255,.28);margin:22px 0 10px;max-width:520px}
+.meter i{position:absolute;inset:0 auto 0 0;border-radius:9px;background:currentColor}
+.replies .meter,.threads .meter{background:rgba(29,11,46,.2)}
+.meter-labels{display:flex;justify-content:space-between;max-width:520px;font-size:.8em;opacity:.8}
+
+ol.threadlist{list-style:none;margin:28px 0 0;padding:0;counter-reset:rank}
+ol.threadlist li{counter-increment:rank;display:grid;grid-template-columns:2.2em 1fr auto;gap:14px;
+  align-items:baseline;padding:14px 0;border-top:2px solid currentColor}
+ol.threadlist li:last-child{border-bottom:2px solid currentColor}
+ol.threadlist li::before{content:counter(rank);font-family:var(--display);font-weight:800;font-size:1.6em}
+ol.threadlist a{font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+ol.threadlist a:hover{text-decoration:underline}
+ol.threadlist .count{font-family:var(--display);font-weight:800;white-space:nowrap;font-size:1.2em}
+.footer{padding:40px;text-align:center;background:var(--coal);font-size:.85em;opacity:.9}
+
+/* index page */
+.index{background:var(--plum);min-height:100vh;padding:clamp(24px,6vw,72px)}
+.index ul{list-style:none;padding:0;margin:28px 0 0;max-width:760px}
+.index li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid rgba(255,248,236,.25)}
+.index a{font-weight:700;text-decoration:none}
+.index a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+
+<section class="hero"><div class="inner">
+  <img class="avatar" src="https://a.ppy.sh/21484771" alt="">
+  <h1><span>E5_Shadow's</span><span>2026 in</span><span>OT</span></h1>
+  <p class="sub">2026 was quite the year in OT, scroll down.</p>
+</div></section>
+
+<section class="posts"><div class="inner">
+  <h2>You made</h2>
+  <div class="big">185</div>
+  <p class="sub">posts. That's more than 92% of the
+  457 OT'ers who posted this year: <strong>Top 8.4%</strong>,
+  rank #39.</p>
+  <div class="meter" role="img" aria-label="Posted more than 92% of users"><i style="width:91.6%"></i></div>
+  <div class="meter-labels"><span>fewest posts</span><span>most posts</span></div>
+</div></section>
+
+<section class="chars"><div class="inner">
+  <h2>You typed</h2>
+  <div class="big long">26,452</div>
+  <p class="sub">characters across your 185 posts,
+  about 143 per post.</p>
+  <p class="note">BBcode and stuff isn't counted</p>
+</div></section>
+
+<section class="pics"><div class="inner">
+  <h2>You posted</h2><div class="big">32</div><p class="sub">pictures, spread over 29 of your 185 posts.</p>
+</div></section>
+
+<section class="threads"><div class="inner">
+  <h2>You created</h2>
+  <div class="big">13</div>
+  <p class="sub">threads in 2026.</p>
+</div></section>
+
+<section class="words"><div class="inner">
+  <h2>Your threads average</h2><div class="big">33.5</div><p class="sub">words in the opening post, across your 13 threads. A solid effort.</p>
+</div></section>
+
+<section class="replies"><div class="inner">
+  <h2>Your threads got</h2><div class="big">123</div><p class="sub">replies in total. That puts you in the <strong>Top 25%</strong> of 186 OTers who make threads (get a life).</p><div class="meter" role="img" aria-label="Higher than 75% of thread starters"><i style="width:75.0%"></i></div><div class="meter-labels"><span>fewest replies</span><span>most replies</span></div>
+</div></section>
+
+<section class="top"><div class="inner">
+  <h2>Your most successful threads</h2><p class="sub">The threads OT'ers couldn't stop shitposting on.</p><ol class="threadlist"><li><a href="https://osu.ppy.sh/community/forums/topics/2229525">whoever solves first gets 50 ot!bucks</a><span class="count">13 replies</span></li><li><a href="https://osu.ppy.sh/community/forums/topics/2246162">ITT 81 FROM THE FUTURE</a><span class="count">13 replies</span></li><li><a href="https://osu.ppy.sh/community/forums/topics/2251119">VOICE REVEAL</a><span class="count">13 replies</span></li><li><a href="https://osu.ppy.sh/community/forums/topics/2255659">here we are</a><span class="count">13 replies</span></li><li><a href="https://osu.ppy.sh/community/forums/topics/2223286">EMERGENCY</a><span class="count">12 replies</span></li></ol>
+</div></section>
+
+<section class="bottom"><div class="inner">
+  <h2>The failed thread corner</h2><p class="sub">Threads that got the fewest replies. Someone should bump them.</p><ol class="threadlist"><li><a href="https://osu.ppy.sh/community/forums/topics/2246634">ITT -5: Go Up</a><span class="count">2 replies</span></li><li><a href="https://osu.ppy.sh/community/forums/topics/2225365">the fact of the matter is</a><span class="count">3 replies</span></li><li><a href="https://osu.ppy.sh/community/forums/topics/2237078">New Awesome Incredible Cool Impressive Idea</a><span class="count">6 replies</span></li><li><a href="https://osu.ppy.sh/community/forums/topics/2233906">!theo</a><span class="count">7 replies</span></li><li><a href="https://osu.ppy.sh/community/forums/topics/2222797">for gengar9nn</a><span class="count">9 replies</span></li></ol>
+</div></section>
+
+<section class="locked"><div class="inner">
+  <h2>Threads locked</h2><div class="big">0</div><p class="sub">Not one of your 13 threads got locked. Suspiciously well-behaved.</p>
+</div></section>
+
+<!--ot-twin-->
+<style>
+.twin{background:#c8f23d;color:var(--coal)}
+.twin-avatar{width:clamp(96px,22vw,168px);aspect-ratio:1;border-radius:50%;object-fit:cover;
+  border:5px solid var(--coal);background:#fff;margin:6px 0 24px}
+.twin-name{font-family:var(--display);font-weight:800;font-size:clamp(44px,12vw,120px);
+  line-height:.95;letter-spacing:-.03em;margin:0 0 .3em;overflow-wrap:anywhere}
+.twin-name a{text-decoration:none}
+.twin-name a:hover{text-decoration:underline}
+</style>
+<section class="twin"><div class="inner">
+  <h2>Your OT-twin is</h2><img class="twin-avatar" src="https://a.ppy.sh/32397566" alt=""><p class="twin-name"><a href="https://osu.ppy.sh/users/32397566">jaaaaacx</a></p><p class="sub">You both posted in 21 threads this year, and they wrote 73 posts in them.</p><p class="sub">congrats on the twinship! nobody else gets to be twins with each other.</p>
+</div></section>
+<!--/ot-twin-->
+
+<!--personal-note-->
+<style>
+.personal{background:var(--paper);color:var(--coal)}
+.personal-text p{font-size:clamp(20px,3.4vw,28px);line-height:1.5;font-weight:500;max-width:30em;margin:0 0 1em}
+.personal-sig{font-family:var(--display);font-weight:800;font-size:clamp(20px,3vw,26px)}
+</style>
+<section class="personal" id="personal-note"><div class="inner">
+  <h2>A little comment from our glorious president hyperastro:</h2>
+  <div class="personal-text"><p>Hello E5_Shadow you haven&#x27;t interacted much this year, hopefully next year we do. I really liked your puzzle thread! hopefully you post more in OT during 2027 (happy new years)</p></div>
+  
+</div></section>
+<!--/personal-note-->
+
+<div class="footer">This OT!Re-cap is brought you by the glorious OT Government (All Hail OT!).</div>
+
+</body>
+</html>
